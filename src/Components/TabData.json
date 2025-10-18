@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Tesla Model S",
+      "brand": "Tesla",
+      "image": "/images/e1.jpg",
+      "carType": "electric"
+    },
+    {
+      "id": 2,
+      "title": "Tesla Model 3",
+      "brand": "Tesla",
+      "image": "/images/e2.jpg",
+      "carType": "electric"
+    },
+    {
+      "id": 3,
+      "title": "BMW i4",
+      "brand": "BMW",
+      "image": "/images/e3.png",
+      "carType": "electric"
+    },
+    {
+      "id": 4,
+      "title": "Toyota Land Cruiser",
+      "brand": "Toyota",
+      "image": "/images/s1.jpeg",
+      "carType": "suv"
+    },
+    {
+      "id": 5,
+      "title": "BMW X5",
+      "brand": "BMW",
+      "image": "/images/s2.jpg",
+      "carType": "suv"
+    },
+    {
+      "id": 6,
+      "title": "Mercedes GLE",
+      "brand": "Mercedes-Benz",
+      "image": "/images/s3.webp",
+      "carType": "suv"
+    }
+  ]
+}
